@@ -74,8 +74,6 @@
 - Package management
 - Data pipelines
 - Automation scripts
-- Exception handling
-- Unit testing
 - Performance optimization
 
 ---
@@ -93,9 +91,6 @@
 - K-Nearest Neighbors
 - Gradient Boosting
 - XGBoost
-- LightGBM
-- CatBoost
-- Naive Bayes
 
 **Unsupervised Learning**
 - K-Means Clustering
@@ -105,53 +100,25 @@
 - Gaussian Mixture Models
 - Mean Shift Clustering
 - Principal Component Analysis
-- Independent Component Analysis
-- Anomaly Detection
-- Dimensionality Reduction
 
 **Model Evaluation**
 - Training, validation and testing
 - Cross-validation
 - Confusion Matrix
-- Precision, Recall and F1-score
-- ROC-AUC
 - Feature Importance
 - Hyperparameter Optimization
 - Grid Search
-- Randomized Search
-- Model Calibration
-- Class Imbalance Handling
+
 
 ### Deep Learning & Neural Networks
 
 **Neural Network Architectures**
 - Artificial Neural Networks
-- Multilayer Perceptrons
 - Convolutional Neural Networks
 - Recurrent Neural Networks
-- Long Short-Term Memory Networks
-- Gated Recurrent Units
-- Autoencoders
-- Variational Autoencoders
-- Generative Adversarial Networks
-- U-Net
-- ResNet
-- EfficientNet
-- Vision Transformers
-- Siamese Networks
+  
 
 **Deep Learning Concepts**
-- Forward Propagation
-- Backpropagation
-- Activation Functions
-- Loss Functions
-- Gradient Descent
-- Adam and AdamW Optimizers
-- Batch Normalization
-- Dropout
-- Transfer Learning
-- Fine-Tuning
-- Data Augmentation
 - Semantic Segmentation
 - Object Detection
 - Image Classification
@@ -159,21 +126,10 @@
 ### Deep Learning Frameworks
 - PyTorch
 - TensorFlow
-- Keras
-- TorchVision
-- PyTorch Lightning
-- ONNX
 - Hugging Face Transformers
 
 ### Computer Vision
-- OpenCV
 - Scikit-image
-- Pillow
-- TorchVision
-- Detectron2
-- Ultralytics YOLO
-- MMDetection
-- Segment Anything Model (SAM)
 
 ### AI Applications in Geospatial Engineering
 - Satellite Image Classification
@@ -196,44 +152,16 @@
 ### Large Language Models
 - Llama
 - Qwen
-- Mistral
-- Gemma
 - Phi
 - GPT model families
-- BERT
-- Sentence-BERT
 
 ### LLM Development Frameworks
 - Hugging Face
 - LangChain
 - LlamaIndex
 - Ollama
-- LiteLLM
-- Haystack
 
-### Embeddings and Semantic Search
-- Cohere Embeddings
-- Sentence Transformers
-- Vector Representations
-- Cosine Similarity
-- Semantic Search
-- Vector Similarity Search
-- FAISS
-- ChromaDB
-- Qdrant
-- Weaviate
-- Milvus
 
-### Retrieval-Augmented Generation
-- RAG Architecture
-- Document Chunking
-- Embedding Generation
-- Vector Retrieval
-- Context Retrieval
-- Prompt Engineering
-- Retrieval Evaluation
-- Hybrid Search
-- Reranking
 
 ### AI Application Development
 - Local LLM Deployment
@@ -256,7 +184,6 @@
 - ESA SNAP
 - PCI Geomatica
 - Orfeo ToolBox
-- eCognition
 - Global Mapper
 - ILWIS
 - Google Earth Pro
@@ -326,7 +253,6 @@
 - ArcGIS Desktop
 - GRASS GIS
 - SAGA GIS
-- WhiteboxTools
 - MapInfo Pro
 - Global Mapper
 - ILWIS
@@ -390,9 +316,6 @@
 - LAStools
 - PDAL
 - Open3D
-- Potree
-- Entwine
-- PotreeConverter
 - MeshLab
 - Autodesk ReCap
 
@@ -401,9 +324,6 @@
 - Pix4Dmapper
 - Pix4Dmatic
 - RealityCapture
-- COLMAP
-- Meshroom
-- Blender
 
 ### Point-Cloud Processing
 - Point-Cloud Classification
@@ -572,17 +492,7 @@
 
 ### NoSQL Databases
 - MongoDB
-- Redis
-- Elasticsearch
 - OpenSearch
-
-### Vector Databases
-- FAISS
-- ChromaDB
-- Qdrant
-- Weaviate
-- Milvus
-- pgvector
 
 ### Database Technologies
 - SQL
@@ -593,8 +503,7 @@
 - Spatial Indexing
 - Database Migrations
 - Data Modelling
-- Database Administration
-- Backup and Recovery
+
 
 ---
 
@@ -605,8 +514,6 @@
 - MapServer
 - QGIS Server
 - ArcGIS Enterprise
-- pg_tileserv
-- Martin
 - TiTiler
 
 ### OGC Standards
@@ -617,7 +524,7 @@
 - OGC API Tiles
 - Web Coverage Service (WCS)
 - SensorThings API
-- STAC
+
 
 ### Geospatial Data Delivery
 - Vector Tiles
@@ -638,24 +545,6 @@
 - Google Cloud Platform
 - Oracle Cloud Infrastructure
 
-### AWS Technologies
-- EC2
-- S3
-- RDS
-- Lambda
-- CloudFront
-- IAM
-- ECR
-- ECS
-- EKS
-
-### Microsoft Azure
-- Azure Virtual Machines
-- Azure Blob Storage
-- Azure Database Services
-- Azure Functions
-- Azure Container Registry
-- Azure Kubernetes Service
 
 ### Google Cloud
 - Compute Engine
@@ -682,34 +571,17 @@
 ### Version Control
 - Git
 - GitHub
-- GitLab
-- Bitbucket
 
 ### CI/CD Platforms
 - GitHub Actions
 - GitLab CI/CD
-- Jenkins
 - Azure DevOps Pipelines
-- CircleCI
 
 ### Containerization
 - Docker
 - Docker Compose
-- Podman
-- Container Registries
 - Multi-stage Docker Builds
 
-### Container Orchestration
-- Kubernetes
-- Helm
-- Kustomize
-- Docker Swarm
-
-### Infrastructure as Code
-- Terraform
-- OpenTofu
-- Ansible
-- AWS CloudFormation
 
 ### Reverse Proxies and Web Servers
 - Nginx
@@ -721,70 +593,23 @@
 - Automated Build Pipelines
 - Automated Testing
 - Code Quality Checks
-- Linting
 - Dependency Management
 - Container Image Builds
 - Container Image Publishing
 - Automated Deployment
-- Environment Variables and Secrets
-- Release Management
-- Rollbacks
-- Development, Staging and Production Environments
 
-### Monitoring and Logging
-- Prometheus
-- Grafana
-- ELK Stack
-- OpenTelemetry
-- Loki
-- Sentry
 
----
 
 # 15. MLOPS & MODEL DEPLOYMENT
 
 ### Experiment Tracking
 - MLflow
 - Weights & Biases
-- TensorBoard
-- Neptune.ai
-
-### Data and Model Versioning
-- DVC
-- Git LFS
-- LakeFS
 
 ### Model Deployment
 - FastAPI
-- BentoML
-- TorchServe
 - TensorFlow Serving
-- ONNX Runtime
-- NVIDIA Triton Inference Server
 
-### Workflow Orchestration
-- Apache Airflow
-- Prefect
-- Dagster
-- Kubeflow
-
-### Model Lifecycle Management
-- Dataset Versioning
-- Experiment Tracking
-- Model Registry
-- Model Evaluation
-- Model Deployment
-- Model Monitoring
-- Data Drift Detection
-- Model Drift Detection
-- Reproducible ML Pipelines
-
-### GPU and Accelerated Computing
-- CUDA
-- cuDNN
-- NVIDIA RAPIDS
-- CuPy
-- GPU-enabled PyTorch
 
 ---
 
@@ -793,113 +618,10 @@
 ### Data Processing
 - Apache Spark
 - PySpark
-- Dask
-- Apache Beam
-- Polars
 
-### Streaming and Messaging
-- Apache Kafka
-- RabbitMQ
-- Redis Streams
 
 ### Data Warehousing and Analytics
 - Databricks
-- Delta Lake
-- Snowflake
-- Google BigQuery
-- Amazon Redshift
-- DuckDB
-
-### Workflow and Pipeline Management
-- Apache Airflow
-- Prefect
-- Dagster
-- dbt
-
-### Data Engineering Concepts
-- ETL and ELT Pipelines
-- Data Ingestion
-- Data Cleaning
-- Data Transformation
-- Batch Processing
-- Stream Processing
-- Data Validation
-- Data Warehousing
-- Data Lakes
-- Distributed Computing
-- Pipeline Monitoring
-
----
-
-# 17. SOFTWARE ENGINEERING, TESTING & CODE QUALITY
-
-### Testing Frameworks
-- pytest
-- unittest
-- Jest
-- Vitest
-- Playwright
-- Cypress
-- Selenium
-- Postman
-
-### Code Quality
-- Ruff
-- Black
-- isort
-- Pylint
-- Flake8
-- ESLint
-- Prettier
-- SonarQube
-- mypy
-- TypeScript Compiler
-
-### Software Engineering Practices
-- Object-Oriented Programming
-- Functional Programming
-- Modular Architecture
-- Design Patterns
-- RESTful Architecture
-- Microservices
-- MVC Architecture
-- Clean Code
-- Unit Testing
-- Integration Testing
-- End-to-End Testing
-- Continuous Integration
-- Continuous Delivery
-- Documentation
-- Code Reviews
-
----
-
-# 18. CYBERSECURITY & APPLICATION SECURITY
-
-### Application Security
-- HTTPS and TLS
-- Authentication
-- Authorization
-- OAuth 2.0
-- JWT
-- Role-Based Access Control
-- API Security
-- Secure Secret Management
-- Environment Configuration
-- Input Validation
-- SQL Injection Prevention
-- Cross-Site Scripting Prevention
-- Cross-Site Request Forgery Protection
-
-### Security and Dependency Tools
-- Dependabot
-- Trivy
-- Snyk
-- OWASP ZAP
-- GitHub Secret Scanning
-- Bandit
-
----
 
 # 19. DESIGN, VISUALIZATION & TECHNICAL DOCUMENTATION
 
@@ -908,24 +630,18 @@
 - Adobe Illustrator
 - Adobe Photoshop
 - Canva
-- Inkscape
 - Blender
 
 ### Data Visualization
 - Plotly
 - Matplotlib
 - D3.js
-- Grafana
-- Power BI
 - Tableau
 - ArcGIS Dashboards
 
 ### Documentation
 - Markdown
 - LaTeX
-- Sphinx
-- MkDocs
-- Swagger / OpenAPI
 - Microsoft Word
 - Microsoft PowerPoint
 
@@ -939,9 +655,6 @@
 - Spatial Regression
 - Geographically Weighted Regression
 - Spatial Autocorrelation
-- Moran's I
-- Getis-Ord Gi*
-- Kernel Density Estimation
 - Terrain Modelling
 - Hydrological Modelling
 - Flood Inundation Analysis
@@ -997,9 +710,7 @@ The technologies above support work across the following areas:
 1. Geospatial Artificial Intelligence (GeoAI)
 2. Remote Sensing and Earth Observation
 3. Machine Learning and Deep Learning
-4. Computer Vision
 5. LiDAR and Point-Cloud Processing
-6. Photogrammetry and 3D Reconstruction
 7. GIS and Spatial Data Science
 8. WebGIS and Geospatial Application Development
 9. Spatial Database Engineering
@@ -1009,9 +720,6 @@ The technologies above support work across the following areas:
 13. Environmental and Disaster Risk Modelling
 14. MLOps and AI Model Deployment
 15. DevOps and CI/CD
-16. Data Engineering and Big Data
-17. Scientific Computing and Numerical Modelling
-
 ---
 
 # 23. CURRENT TECHNICAL DEVELOPMENT AREAS
